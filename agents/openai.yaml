@@ -1,0 +1,4 @@
+interface:
+  display_name: "去 AI 味"
+  short_description: "保留事实与必要细节，清理模板腔、废话和防御性写作"
+  default_prompt: "使用 $clear-ai-tone 重写这份中文文档：保留事实、机制、条件和边界，删除废话、模板腔与预防误解式训诫，直接陈述事实和适用条件，补上必要图表，并验证持久文档中的实际结果。"
